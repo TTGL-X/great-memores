@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support - Asi_shop</title>
+  <link rel="stylesheet" href="css/style.css"> <!-- style global (navbar, footer) -->
+  <link rel="stylesheet" href="css/support.css"> <!-- style spécifique Support -->
+</head>
+<body>
+
+  <!-- Navbar identique -->
+  <div class="navpar">
+      <div class="logo">🛒 Asi_shop</div>
+      <div class="links">
+          <a href="home.html">Home</a>
+          <a href="shopping.html">Shopping</a>
+          <a href="about.html">About</a>
+          <a href="support.html" class="active">Support</a>
+          <a href="#" id="logoutBtn" style="color: #ff4444;">Logout</a>
+      </div>
+  </div>
+
+  <!-- Contenu Support -->
+  <section class="support-section">
+      <h1>Need Help?</h1>
+      <p>If you have any issues with your orders or questions, feel free to contact us.</p>
+
+      <div class="support-boxes">
+          <div class="support-card">
+              <h3>Email</h3>
+              <p>support@asishop.com</p>
+          </div>
+          <div class="support-card">
+              <h3>Phone</h3>
+              <p>+123456789</p>
+          </div>
+          <div class="support-card">
+              <h3>FAQ</h3>
+              <p>Check our <a href="#">Frequently Asked Questions</a>.</p>
+          </div>
+      </div>
+  </section>
+
+
+
+<script>
+document.getElementById("logoutBtn").addEventListener("click", (e) => {
+    e.preventDefault();
+
+    // Supprimer l'info de connexion
+    localStorage.removeItem("loggedIn");
+
+    // Rediriger vers login
+    window.location.href = "login.html";
+});
+</script>
+
+
+
+
+  <!-- Footer identique -->
+  <footer>
+      &copy; 2025 Asi_shop — All rights reserved.
+  </footer>
+
+</body>
+</html>

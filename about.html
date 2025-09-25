@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Asishop</title>
+    <link rel="stylesheet" href="css/about.css">
+</head>
+<body>
+    <div class="navpar">
+        <div class="logo">🛒 Asi_shop</div>
+        <div class="links">
+            <a href="home.html">Home</a>
+            <a href="shopping.html">Shopping</a>
+            <a href="about.html">About</a>
+            <a href="support.html">Support</a>
+            <a href="#" id="logoutBtn" style="color: #ff4444;">Logout</a>
+        </div>
+    </div>
+
+    <section class="about-section">
+        <h1>About Us</h1>
+        <p>Welcome to <strong>Asishop</strong> — your favorite place for stylish hoodies and T-shirts! </p>
+        <p>Our goal is simple: provide high-quality clothing at affordable prices, with a smooth and friendly shopping experience.</p>
+        <p>Founded in 2025 by <strong>Assim</strong>, Asishop is built with love and passion for fashion.</p>
+    </section>
+
+
+
+
+
+    <script>
+document.getElementById("logoutBtn").addEventListener("click", (e) => {
+    e.preventDefault();
+
+    // Supprimer l'info de connexion
+    localStorage.removeItem("loggedIn");
+
+    // Rediriger vers login
+    window.location.href = "login.html";
+});
+</script>
+
+
+
+
+
+    <footer class="footer">
+        <p>© 2025 Asishop — All rights reserved.</p>
+    </footer>
+</body>
+</html>

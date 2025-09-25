@@ -1,0 +1,230 @@
+body {
+    margin: 0;
+    position: relative;
+    font-family: "Poppins", sans-serif;
+ background: #f0f6fc;
+    background-size: cover;
+    color: #fff;
+    padding-top: 90px;
+    text-align: center;
+}
+
+.navpar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 50px;
+    background: rgba(0,0,0,0.3);
+    position: fixed;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+
+.navpar a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 30px;
+    font-weight: 500;
+}
+
+.logo {
+    font-size: 2em;
+}
+.links a {
+    position: relative;
+}
+
+.links a::after{
+    content:'';
+    position: absolute;
+    left:0;
+    bottom: -6px;;
+    width:100%;
+    height:3px;
+    background: #fdfdfd;
+    border-radius:5px;
+    transform: scaleX(0);
+    transition:transform .5s;
+}
+.links a:hover::after{
+    transform: scaleX(1);
+}
+
+
+.h1{
+    margin-top: 120px;
+    font-family: cursive;
+    color:gray;
+}
+
+.product-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 80px auto;
+    position: relative;
+    max-width: 1000px;
+}
+
+.product-container {
+    display: flex;
+    width: 100%;
+    background: rgba(255,255,255,0.05);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(255,255,255,0.1);
+}
+
+.product-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0,0,0,0.2);
+    position: relative;
+}
+
+.product-image img {
+    max-width: 100%;
+    max-height: 400px;
+    object-fit: contain;
+}
+
+.product-details {
+    flex: 1;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: black;
+}
+
+.product-details h2 {
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+
+.product-details p {
+    font-size: 1.1em;
+    margin-bottom: 15px;
+}
+
+.product-chart p {
+    margin: 5px 0;
+}
+
+#productPrice {
+    font-size: 1.5em;
+    color: gray;
+    margin: 15px 0;
+}
+
+#buyBtn {
+    display: block;     
+    margin: 10px auto; 
+    width:200px;
+    padding: 15px;
+    background: #48d244;
+    border: none;
+    border-radius: 10px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+#buyBtn:hover {
+    transform: scale(1.05);
+    background: #30daac;
+}
+
+.arrow {
+    background: rgba(255,255,255,0.1);
+    border: none;
+    font-size: 2em;
+    color: gray;
+    cursor: pointer;
+    padding: 15px;
+    border-radius: 40px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: 0.3s;
+    z-index: 5;
+}
+#prev {
+    left:-80px; 
+}
+
+#next {
+    right:-80px; 
+}
+
+
+
+.arrow:hover {
+    background: rgba(83, 76, 76, 0.3);
+}
+
+/* Responsive */
+@media screen and (max-width: 900px){
+    .product-container {
+        flex-direction: column;
+    }
+    .arrow {
+        left: 10px !important;
+        right: 10px !important;
+        top: auto;
+        bottom: -50px;
+        transform: none;
+    }
+}
+
+
+
+.footer {
+    background: rgba(0,0,0,0.5);
+    color: rgb(15, 15, 15);
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    font-size: 0.9em;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.footer a {
+    color: rgb(15, 15, 15);
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.social-icons {
+    margin: 10px 0;
+}
+
+.social-icons img {
+    width: 25px;
+    margin: 0 5px;
+    filter: brightness(0) invert(1); /* makes icons white if they are dark */
+    transition: transform 0.2s;
+}
+
+.social-icons img:hover {
+    transform: scale(1.1);
+}
+
+.thankyou {
+    margin-top: 10px;
+    font-style: italic;
+    font-size: 0.85em;
+}
+

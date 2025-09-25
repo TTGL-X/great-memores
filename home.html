@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Products</title>
+    <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+    <div class="navpar">
+        <div class="logo">🛒 Asi_shop</div>
+        <div class="links">
+            <a href="#">Home</a>
+            <a href="shopping.html">Shopping</a>
+            <a href="about.html">About</a>
+            <a href="support.html">Support</a>
+            <a href="#" id="logoutBtn" style="color: #ff4444;">Logout</a>
+        </div>
+    </div>
+    <div class="h1"><h1>welcom to ur shop XD</h1></div>
+
+    <div class="product-section">
+        <button id="prev" class="arrow">&#10094;</button>
+        <div class="product-container">
+            <div class="product-image">
+                <img id="productImg" src="images/tshirt1.jpg" alt="T-shirt">
+            </div>
+            <div class="product-details">
+                <h2 id="productName">White T-Shirt</h2>
+                <p id="productDesc">Stylish white t-shirt made from 100% cotton.</p>
+                <div class="product-chart">
+                    <p>Sizes: S, M, L, XL</p>
+                    <p>Color: White</p>
+                </div>
+                <h3 id="productPrice">$25</h3>
+                <button id="buyBtn">Buy Now</button>
+            </div>
+        </div>
+        <button id="next" class="arrow">&#10095;</button>
+    </div>
+
+    <script src="js/home.js"></script>
+
+
+
+
+
+<script>
+document.getElementById("logoutBtn").addEventListener("click", (e) => {
+    e.preventDefault();
+
+    // Supprimer l'info de connexion
+    localStorage.removeItem("loggedIn");
+
+    // Rediriger vers login
+    window.location.href = "login.html";
+});
+</script>
+
+
+
+
+
+
+    <footer class="footer">
+    <p>© 2025 Asishop — All rights reserved.</p>
+    <p>
+        <a href="#">Terms of Service</a> | 
+        <a href="#">Privacy Policy</a> | 
+        <a href="about.html">About Us</a> | 
+        <a href="support.html">Support</a>
+    </p>
+    <div class="social-icons">
+        <a  href="#"><img src="./images/facebook.png" alt="Facebook"></a>
+        <a  href="#"><img src="./images/instagram.png" alt="Instagram"></a>
+        <a  href="#"><img src="./images/twitter (1).png" alt="Twitter"></a>
+    </div>
+    <p class="thankyou">Thanks for shopping with us ❤️</p>
+</footer>
+
+
+
+
+</body>
+</html>
